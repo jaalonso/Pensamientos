@@ -131,7 +131,7 @@ encontrando.
     que cuenta no es lo que se dice, sino lo que no es necesario decir.
   + El sentimiento del absurdo, a la vuelta de cualquier calle, puede
     abofetear en pleno rostro a cualquier hombre.
-  + En medio del invierno, aprendí por fin que había en mí un verano
+  + En medio del invierno, aprendía por fin que había en mí un verano
     invencible.
   + Envejecer es pasar de la pasión a la compasión.
   + Inocente es quien no necesita explicarse.
@@ -772,6 +772,9 @@ encontrando.
     punto donde nos aprieta el zapato, tampoco pensamos en todos
     nuestros asuntos que marchan perfectamente bien sino en alguna
     pequeñez insignificante que nos disgusta.
+  + Cada día es una pequeña vida: cada despertar y levantarse, un
+    pequeño nacimiento; cada fresca mañana, una pequeña juventud; y cada
+    acostarse y dormirse, una pequeña muerte.
   + Cada nación se burla de las otras, y todas tienen razón.
   + Cada uno toma los límites de su propio campo de visión por los
     límites del mundo.
@@ -2368,8 +2371,7 @@ encontrando.
   + Quien no dispone de dos tercios del día para sí mismo es un esclavo.
   + Quien se sabe profundo, se esfuerza por ser claro; quien desea
     parecer profundo a la gran masa, se esfuerza por ser oscuro.
-  + Quien tiene un porqué para vivir, puede soportar casi cualquier
-    cómo.
+  + Quien tiene un porqué para vivir puede soportar casi cualquier cómo.
   + Se puede vivir y vivir felizmente sin recordar, pero es imposible
     vivir sin olvidar.
   + Sin música, la vida sería un error.
@@ -2417,6 +2419,7 @@ encontrando.
     con la soledad.
   + La memoria del corazón elimina los malos recuerdos y magnifica los
     buenos, y gracias a ese artificio, logramos sobrellevar el pasado.
+  + La vida no es la que uno vivió, sino la que uno recuerda.
   + Lo más importante que aprendí a hacer después de los cuarenta años
     fue a decir no cuando es no.
   + Lo que importa en la vida no es lo que te pasa sino lo que recuerdas
@@ -3143,7 +3146,7 @@ encontrando.
     lado, haciendo otra cosa, siendo alguien distinto.
 
 * [[https://es.wikipedia.org/wiki/Isaac_Newton][Isaac Newton (1643-1727)]]
-  + La verdad siempre se halla en la simplicidad y no en la
+  + La verdad se encuentra siempre en la simplicidad, y no en la
     multiplicidad y confusión de las cosas.
   + Lo que sabemos es una gota de agua; lo que ignoramos es el océano.
   + Los seres humanos construimos demasiados muros y no suficientes
@@ -4052,6 +4055,8 @@ encontrando.
     intentarlo todo.
   + Elige por maestro aquél a quien admires, más por lo que en él vieres
     que por lo que escuchares de sus labios.
+  + Empieza ahora mismo a vivir y considera cada día como una vida
+    completa.
   + En cuanto el hombre busca una parte de él fuera de sí mismo, cae bajo
     la esclavitud de la fortuna.
   + Enseñando aprendemos.
@@ -5052,6 +5057,8 @@ encontrando.
   + Nada sucede por casualidad, en el fondo las cosas tienen su plan
     secreto, aunque nosotros no lo entendamos.
   + Si bien buscas, encontrarás.
+  + ¿Te has dado cuenta de que el rostro de quien mira se refleja en la
+    mirada del otro, como en un espejo, en lo que llamamos pupila?
   + Un recipiente vacío hace el sonido más fuerte, por eso los que
     tienen un menor ingenio son los más grandes charlatanes.
 
