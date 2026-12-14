@@ -425,6 +425,8 @@ encontrando.
     coraje de perder de vista la orilla.
   + Muchas veces las palabras que tendríamos que haber dicho no se
     presentan ante nuestro espíritu hasta que ya es demasiado tarde.
+  + Todo está dicho ya; pero como nadie escucha, siempre hay que volver
+    a empezar.
 
 * [[https://es.wikipedia.org/wiki/Andr%C3%A9_Malraux][André Malraux]]
   + En la política es a veces como en la gramática: un error en el que
@@ -711,7 +713,7 @@ encontrando.
 * [[https://es.wikipedia.org/wiki/Ant%C3%B3n_Ch%C3%A9jov][Antón Chéjov]]
   + Las personas inteligentes quieren aprender. Las demás, enseñar.
 
-* [[https://es.wikipedia.org/wiki/Arist%C3%B3teles][Aristóteles (384-322 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Arist%C3%B3teles][Aristóteles (384-322 a. C.)]]
   + Cualquiera puede enfadarse, eso es algo muy sencillo. Pero enfadarse
     con la persona adecuada, en el grado exacto, en el momento oportuno,
     con el propósito justo y del modo correcto, eso, ciertamente, no
@@ -1240,7 +1242,7 @@ encontrando.
     la pones en una tetera se convierte en la tetera. El agua puede
     fluir o puede chocar. Sé agua, amigo mío.
 
-* [[https://es.wikipedia.org/wiki/Buda_Gautama][Buda Gautama (c. 563-483 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Buda_Gautama][Buda Gautama (c. 563-483 a. C.)]]
   + Cada mañana nacemos de nuevo. Lo que hacemos hoy es lo que más
     importa.
   + Duda de todo. Encuentra tu propia luz.
@@ -1497,7 +1499,7 @@ encontrando.
     repetición frecuente, porque la familiaridad no se distingue
     fácilmente de la verdad.
 
-* [[https://es.wikipedia.org/wiki/Cicer%C3%B3n][Cicerón (106-43 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Cicer%C3%B3n][Cicerón (106-43 a. C.)]]
   + Ciertamente, la ignorancia de los males venideros nos es más útil
     que su conocimiento.
   + Cualquier hombre puede cometer errores, pero sólo un idiota persiste
@@ -1538,7 +1540,7 @@ encontrando.
     cortar así por una decisión de su voluntad; no va a quedarse con la
     mente en blanco.
 
-* [[https://es.wikipedia.org/wiki/Confucio][Confucio (551-479 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Confucio][Confucio (551-479 a. C.)]]
   + Algún dinero evita preocupaciones; mucho, las atrae.
   + Aprender sin pensar es inútil. Pensar sin aprender, peligroso.
   + Aquel que sabe cuánto basta, siempre tiene bastante.
@@ -3002,7 +3004,7 @@ encontrando.
   + Es más fácil embaucar a una multitud que a un solo hombre.
   + Tu estado de ánimo es tu destino.
 
-* [[https://es.wikipedia.org/wiki/Her%C3%A1clito][Heráclito de Éfeso (c. 535 – c. 475 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Her%C3%A1clito][Heráclito de Éfeso (c. 535 – c. 475 a. C.)]]
   + Día a día, lo que eliges, lo que piensas y lo que haces es en lo que
     te conviertes.
   + El buen carácter no se forma en una semana o un mes. Se crea poco a
@@ -3772,7 +3774,7 @@ encontrando.
   + La ventaja de ser inteligente es que así resulta más fácil pasar por
     tonto. Lo contrario es mucho más difícil.
 
-* [[https://es.wikipedia.org/wiki/Lao-Tse][Lao-Tse (siglo VI a.C.)]]
+* [[https://es.wikipedia.org/wiki/Lao-Tse][Lao-Tse (siglo VI a. C.)]]
   + Buscando el saber, cada día algo se añade. \\
     Siguiendo el Tao, cada día algo se resta.  \\
     Resta y resta, hasta llegar al no-actuar.  \\
@@ -4027,7 +4029,7 @@ encontrando.
 * [[https://twitter.com/ramalhoorg?lang=es][Luciano Ramalho]]
   + La abstracción prematura es tan mala como la optimización prematura.
 
-* [[https://es.wikipedia.org/wiki/S%C3%A9neca][Lucio Anneo Séneca (4 a.C. – 65 d.C.)]]
+* [[https://es.wikipedia.org/wiki/S%C3%A9neca][Lucio Anneo Séneca (4 a. C. – 65 d.C.)]]
   + Atribuimos al lugar y al tiempo algunos de nuestros defectos, mas
     éstos a cualquier sitio que nos traslademos nos han de acompañar.
   + Brevísima y agitadísima es la vida de aquellos que olvidan el
@@ -4059,7 +4061,6 @@ encontrando.
     completa.
   + En cuanto el hombre busca una parte de él fuera de sí mismo, cae bajo
     la esclavitud de la fortuna.
-  + Enseñando aprendemos.
   + Es menester consagrarse a los estudios y a los autores de la
     sabiduría, a fin de aprender sus descubrimientos y andar en busca de
     lo que ellos no descubrieron: así es como el alma falta de redención
@@ -4085,6 +4086,7 @@ encontrando.
     bien narrada.
   + Largo es el camino de la enseñanza por medio de teorías; breve y
     eficaz por medio de ejemplos.
+  + Las personas aprenden mientras enseñan.
   + Lee siempre autores reconocidos y, si en alguna ocasión te agradare
     recurrir a otros, vuelve luego a los primeros.
   + Lo importante no es qué soportas, sino de qué manera.
@@ -4192,7 +4194,7 @@ encontrando.
     que desaparezca lo problemático.
   + Lo que se deja expresar, debe ser dicho de forma clara; sobre lo que
     no se puede hablar, es mejor callar.
-  + Los límites de mi lenguaje son los límites de mi mundo.
+  + Los límites de mi lenguaje significan los límites de mi mundo.
   + No busquéis el significado, buscad el uso.
   + Si por eternidad se entiende no una duración temporal infinita, sino
     la intemporalidad, entonces vive eternamente quien vive en el
@@ -4589,6 +4591,11 @@ encontrando.
     retiro y nuestra soledad.
   + La mejor cosa del mundo es saber estar consigo mismo.
   + La prueba más clara de la sabiduría es una alegría continua.
+  + Las abejas liban aquí y allá las flores, pero después hacen con
+    ellas miel, que es toda suya; ya no es tomillo ni mejorana. Así
+    también, el discípulo transformará y fundirá los fragmentos tomados
+    de otros para hacer una obra enteramente suya: a saber, su propio
+    juicio.
   + La señal más clara de la sabiduría es el gozo constante. Ama la
     vida, ama la belleza y la salud. Su tarea propia es saber usar esos
     bienes de manera mesurada, y saberlos perder con entereza. El alma,
@@ -4928,7 +4935,7 @@ encontrando.
   + Siempre estoy haciendo lo que no puedo hacer, para poder aprender a
     hacerlo.
 
-* [[https://es.wikipedia.org/wiki/Parm%C3%A9nides_de_Elea][Parménides de Elea (Siglo V a.C.)]]
+* [[https://es.wikipedia.org/wiki/Parm%C3%A9nides_de_Elea][Parménides de Elea (Siglo V a. C.)]]
   + Lo que es, es; y lo que no es, no es. Este es el único camino de la
     verdad.
 
@@ -5032,7 +5039,7 @@ encontrando.
     que la fuente del bien la buscan lejos, cuando la llevan dentro de
     su corazón.
 
-* [[https://es.wikipedia.org/wiki/Plat%C3%B3n][Platón (427-347 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Plat%C3%B3n][Platón (427-347 a. C.)]]
   + Buscando el bien de nuestros semejantes, encontramos el nuestro.
   + El hombre es un ser en busca de sentido.
   + El matemático es perfecto sólo en la medida en que es un hombre
@@ -5129,7 +5136,7 @@ encontrando.
 * Proverbio suizo
   + Las palabras son enanos, los ejemplos son gigantes.
 
-* Proverbio Zen
+* Proverbio zen
   + Acepta lo que no puedas cambiar y cambia lo que no puedas aceptar.
   + Come cuando tengas hambre, duerme cuando estés cansado.
   + Con cada paso que das alcanzas tu meta.
@@ -5144,6 +5151,8 @@ encontrando.
   + La primavera llega, \\
     la hierba crece por sí sola.
   + Eres lo que piensas.
+  + El ojo no se ve a sí mismo; la espada no se corta a sí misma; el
+    dedo no se toca a sí mismo: la mente no se conoce a sí misma.
   + Mientras distingas, arriba de abajo, izquierda de derecha, antes de
     después, serás esclavo del convencionalismo.
   + No confundáis la luna con el dedo que la señala.
@@ -5591,7 +5600,7 @@ encontrando.
     se apagan.
   + La atención es la forma más rara y pura de generosidad.
 
-* [[https://es.wikipedia.org/wiki/S%C3%B3crates][Sócrates (479-399 a.C.)]]
+* [[https://es.wikipedia.org/wiki/S%C3%B3crates][Sócrates (479-399 a. C.)]]
   + Con cordura y buen humor, la vejez es soportable; pero con un
     carácter opuesto, lo mismo la vejez que la juventud son
     desgraciadas.
@@ -5626,7 +5635,7 @@ encontrando.
   + Decide que estés donde estés, es el mejor lugar que existe. Una vez
     que comienzas a comparar, no hay fin.
 
-* [[https://es.wikipedia.org/wiki/Sol%C3%B3n][Solón (c. 638 a.C. - 558 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Sol%C3%B3n][Solón (c. 638 a. C. - 558 a. C.)]]
   + Conócete a ti mismo.
   + Hay que ocupar en todo el justo medio.
   + Me hago viejo aprendiendo siempre multitud de cosas.
@@ -5772,7 +5781,7 @@ encontrando.
 * [[https://es.wikipedia.org/wiki/T%C3%A1cito][Tácito]]
   + Todo lo que se ignora tiende a magnificarse.
 
-* [[https://es.wikipedia.org/wiki/Tales_de_Mileto][Tales de Mileto (aprox. 624-546 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Tales_de_Mileto][Tales de Mileto (aprox. 624-546 a. C.)]]
   + Cuida tus palabras; que ellas no levanten un muro entre ti y los que
     contigo viven.
   + De todo lo que es posible aprender, elige y aprende lo mejor; y de
@@ -5784,7 +5793,7 @@ encontrando.
   + No digas lo que quieres hacer para que no se burlen de ti, si no
     completas tu resolución.
 
-* [[https://es.wikipedia.org/wiki/Terencio][Terencio (185-159 a.C.)]]
+* [[https://es.wikipedia.org/wiki/Terencio][Terencio (185-159 a. C.)]]
   + Cuando no se puede lograr lo que se quiere, mejor cambiar de
     actitud.
   + Hombre soy; nada humano me es ajeno (/Homo sum; humani nihil a me
@@ -6123,9 +6132,8 @@ encontrando.
     vive.
   + Sufrimos demasiado por lo poco que nos falta y gozamos poco de lo
     mucho que tenemos.
-  + Todo el mundo es un escenario, y todos, hombres y mujeres, son meros
-    actores. Todos tienen sus entradas y salidas, y cada hombre en su
-    vida representa muchos papeles, siendo los actos siete edades.
+  + Todo el mundo es un escenario, y todos los hombres y mujeres, meros
+    actores.
   + Un hombre que no se alimenta de sus sueños envejece pronto.
   + Un tonto se cree sabio, pero un sabio se sabe tonto.
   + Qué época tan terrible esta en que unos idiotas gobiernan a unos
@@ -6180,9 +6188,8 @@ encontrando.
   + La gente lleva vidas cada vez más solitarias en un planeta cada vez
     más conectado.
 
-* [[https://es.wikipedia.org/wiki/Zen%C3%B3n_de_Citio][Zenón de Citio (334-262 a.C.)]]
-  + La naturaleza nos dio dos oídos y una sola boca para que escuchemos
-    más de lo que hablamos.
+* [[https://es.wikipedia.org/wiki/Zen%C3%B3n_de_Citio][Zenón de Citio (c. 334-262 a. C.)]]
+  + Tenemos dos oídos y una sola boca para escuchar más y hablar menos.
   + Una cosa bien hecha, aunque sea poco a poco, no es poca cosa.
 
 * [[https://es.wikipedia.org/wiki/Zhuangzi][Zhuangzi]]
