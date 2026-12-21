@@ -1014,8 +1014,8 @@ encontrando.
   + Los hombres se equivocan al creerse libres; y esta opinión consiste
     solo en que son conscientes de sus acciones e ignorantes de las
     causas que las determinan.
-  + Me he esmerado en no ridiculizar ni lamentar ni detestar las
-    acciones humanas, sino en entenderlas.
+  + Me he esforzado con diligencia en no reírme de las acciones humanas,︈
+    ni lamentarlas, ni detestarlas, sino en comprenderlas.⁬
   + No burlarse de las acciones humanas, no lamentarlas ni detestarlas,
     sino comprenderlas.
   + No hay esperanza que no esté acompañada de miedo, ni miedo que no
@@ -1596,6 +1596,7 @@ encontrando.
   + ¿Quieres que te enseñe lo que es el conocimiento? Considerar que
     sabes lo que sabes y que no sabes lo que no sabes: en eso consiste
     el conocimiento.
+  + Saber lo que se sabe y saber lo que no se sabe: eso es saber.
   + Ser ofendido no es nada a menos que continúes recordándolo.
   + Si persigues dos conejos, no atrapas ninguno.
   + Solo puede ser feliz siempre el que sabe ser feliz con todo.
@@ -2322,9 +2323,9 @@ encontrando.
     más lista trata de conseguir con toda su listeza.
   + La sencillez y naturalidad son el supremo y último fin de la
     cultura.
-  + La serpiente que no puede mudar de piel perece. Lo mismo les ocurre
-    a los espíritus a quienes se impide cambiar de opiniones: dejan de
-    ser espíritu.
+  + La serpiente que no puede mudar la piel perece. Igualmente los
+    espíritus a los que se les impide cambiar de opinión: dejan de ser
+    espíritu.
   + La ventaja de tener mala memoria es que se goza muchas veces con las
     mismas cosas.
   + La vida es cien veces más corta de lo que sería necesario para que
@@ -2747,6 +2748,8 @@ encontrando.
     descubrimiento es el arte de la correcta generalización.
 
 * [[https://es.wikipedia.org/wiki/Hans-Georg_Gadamer][Hans-Georg Gadamer (1900-2002)]]
+  + El arte de preguntar es el arte de seguir preguntando, y esto
+    significa que es el arte de pensar.
   + El ser, en cuanto puede ser comprendido, es lenguaje.
 
 * [[https://es.wikipedia.org/wiki/Haruki_Murakami][Haruki Murakami]]
@@ -3836,8 +3839,9 @@ encontrando.
   + Preocúpate por lo que otros piensen de ti y siempre serás su
     prisionero.
   + Proyecta lo difícil partiendo de donde aún es fácil.
-  + Quien conoce a los demás, posee inteligencia. Quien se conoce a sí
-    mismo, posee clarividencia.
+  + Quien conoce a los demás posee inteligencia; quien se conoce a sí
+    mismo posee lucidez. Quien vence a los demás tiene fuerza; quien se
+    vence a sí mismo es fuerte.
   + Quien cree en sí mismo no tiene necesidad de convencer a los demás.
   + ¿Quién es capaz de aclarar lo turbio aquietándolo poco a poco?
     ¿Quién es capaz de dar vida a lo que está en reposo moviéndolo poco
@@ -4190,6 +4194,8 @@ encontrando.
   + De lo que no se puede hablar, hay que callar.
   + El que hoy en día enseña filosofía da al otro alimentos no para
     complacerle, sino para modificar su gusto.
+  + Lа fіloѕofía еѕ una luсhа соntrа el еmbruјаmientο de nuеѕtrο
+    еntendіmientо mеdіаnte lοѕ rесursοs de nuеѕtro lenguаjе.︅
   + La solución a los problemas que ves en tu vida es vivir en tal forma
     que desaparezca lo problemático.
   + Lo que se deja expresar, debe ser dicho de forma clara; sobre lo que
@@ -5199,8 +5205,8 @@ encontrando.
     perder o ganar.
 
 * [[https://es.wikipedia.org/wiki/Rainer_Maria_Rilke][Rainer María Rilke (1875-1926)]]
-  + El amor consiste en esto: en que dos soledades se protejan,
-    deslinden y se saluden.
+  + El amor consiste en esto: que dos soledades se protejan, se
+    delimiten y se saluden mutuamente.
   + La belleza está en los detalles, en las pequeñas cosas que pasamos
     por alto.
   + La verdadera felicidad no se encuentra en la meta, sino en el camino
