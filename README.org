@@ -137,8 +137,8 @@ encontrando.
   + Inocente es quien no necesita explicarse.
   + La gente nunca está convencida de tus razones, de tu sinceridad, de
     tu seriedad o tus sufrimientos, salvo si te mueres.
-  + La lucha misma hacia las cumbres basta para llenar el corazón de un
-    hombre. Hay que imaginar a Sísifo feliz.
+  + La lucha misma hacia las cumbres basta para llenar un corazón de
+    hombre. Es preciso imaginar a Sísifo feliz.
   + La vida es una suma de todas tus elecciones. Entonces, ¿qué estás
     haciendo hoy?
   + Lo absurdo nace de la confrontación entre la llamada humana y el
@@ -3267,7 +3267,9 @@ encontrando.
   + Cuando los ricos se hacen la guerra, son los pobres los que mueren.
   + Deberíamos adquirir el coraje de no ser como todo el mundo.
   + El infierno son los otros.
-  + El hombre está condenado a ser libre.
+  + El hombre está condenado a ser libre: condenado, porque no se ha
+    creado a sí mismo; libre, porque, una vez arrojado al mundo, es
+    responsable de todo lo que hace.
   + El hombre no es otra cosa que lo que él se hace.
   + Existe mucha gente en el mundo que está en un infierno porque
     depende excesivamente del juicio de los demás.
@@ -4592,9 +4594,9 @@ encontrando.
     verdad debería ser la causa común de uno y otro.
   + El alma que no tiene un fin establecido se pierde; pues, como suele
     decirse, estar en todas partes es no estar en lugar alguno.
-  + Hay que reservarse una trastienda del alma, enteramente nuestra,
-    donde establezcamos nuestra verdadera libertad, nuestro principal
-    retiro y nuestra soledad.
+  + Hemos de reservarnos una trastienda muy nuestra, libre, en la que
+    establezcamos nuestra verdadera libertad y nuestro principal retiro
+    y soledad.
   + La mejor cosa del mundo es saber estar consigo mismo.
   + La prueba más clara de la sabiduría es una alegría continua.
   + Las abejas liban aquí y allá las flores, pero después hacen con
@@ -4864,6 +4866,8 @@ encontrando.
     inyectado el veneno del miedo.... del miedo al cambio.
   + Lo primero es curarnos de la intoxicación de las ideologías
     simplistas y simplificadoras.
+  + Lo primero que hace el hombre frente a una realidad desconocida es
+    nombrarla, bautizarla.
   + Vivir es separarse de lo que fuimos para acercarnos a lo que seremos
     en el futuro.
 
@@ -5169,6 +5173,8 @@ encontrando.
     repente no hay problema.
 
 * [[https://es.wikipedia.org/wiki/Rabindranath_Tagore][Rabindranath Tagore (1861-1941)]]
+  + Agradece a la llama su luz, pero no olvides a quien sostiene la
+    lámpara, de pie en la sombra con paciente constancia.
   + El canal se complace pensando que los ríos no existen sino para
     traerle agua.
   + El gorrión siente lástima por el pavo real y la carga de su cola.
@@ -5678,6 +5684,7 @@ encontrando.
   + La esperanza es una pasión por lo posible.
   + La paciencia es necesaria; uno no puede cosechar inmediatamente allí
     donde ha sembrado.
+  + La subjetividad es la verdad.
   + La tarea se debe plantear difícil, pues sólo la dificultad inspira a
     los nobles de corazón.
   + La vida solo puede comprenderse hacia atrás, pero ha de vivirse
